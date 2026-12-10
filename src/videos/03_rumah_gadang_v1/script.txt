@@ -1,0 +1,13 @@
+[hook] Gempa meruntuhkan rumah beton, tapi rumah kayu tanpa satu paku ini tetap berdiri.
+[rizal] Di Sumatra Barat, Rizal baru selesai membangun rumah beton. Dia bangga banget.
+[ejek] Tiap hari dia menertawakan rumah gadang neneknya: "Rumah tua itu tinggal tunggu roboh!"
+[nenek] Nenek cuma tersenyum. Rumahnya bertumpu di atas batu, tiangnya tidak ditanam.
+[tetangga] Tetangga ikut geleng-geleng: "Disenggol angin saja goyang, Nek."
+[gempa] Lalu suatu sore, gempa datang.
+[beton] Dinding beton Rizal retak, lalu ambruk.
+[lari] Rizal lari ke rumah nenek, yakin rumah itu sudah rata dengan tanah.
+[goyang] Tapi rumah gadang cuma bergoyang dan berderit, seperti menari.
+[reda] Gempa reda. Rumah itu masih berdiri.
+[geser] Hanya tiangnya yang bergeser sedikit dari batu.
+[tukang] Angku Tukang tertawa: "Sambungannya pasak kayu, bukan paku. Rumah ini ikut bergoyang, bukan melawan gempa."
+[akhir] Rizal terdiam di depan reruntuhan betonnya. Nenek menyodorkan teh: "Siapa tadi yang tinggal tunggu roboh?"

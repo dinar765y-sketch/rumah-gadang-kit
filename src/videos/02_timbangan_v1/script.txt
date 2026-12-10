@@ -1,0 +1,14 @@
+[hook] Juragan beras ini kaya dari beras yang nggak pernah dia jual.
+[santai] Kerjanya cuma goyang-goyang di kursi, kipasan pakai duit, sementara anak buahnya teriak ke tiap pembeli: "Lima kilo pas, Bu!"
+[curiga] Lama-lama Bu Tini curiga. Biasanya lima kilo cukup seminggu, sekarang hari Kamis karungnya udah kempes.
+[rumah] Suaminya dituduh nambah nasi. Anaknya dituduh nyemil beras. Kucingnya ikut dimarahin.
+[protes] Dia protes, tapi anak buahnya cuma nunjuk jarum: "Lima kilo pas, Bu!"
+[petugas] Petugas datang ngecek timbangan, lalu nempel stiker: "Sah!"
+[balik] Sampai suatu sore, Bu Tini balik. Nggak bawa polisi. Bawa anaknya.
+[posyandu] "Tadi pagi di posyandu, si Ujang dua belas kilo."
+[jarum] Ujang didudukin di timbangan. Jarumnya nunjuk empat belas.
+[keringat] Anak buahnya keringetan: "Wah, anaknya cepet gede ya, Bu."
+[emak] Emak-emak lain ikut nimbang anak. Satu kelebihan dua kilo. Dua kelebihan dua kilo. Semuanya kelebihan dua kilo.
+[ganjal] Pak RT jongkok, ngintip bawah meja, dan nemu ganjalan kecil yang bisa dicopot tiap ada petugas.
+[kaget] Juragannya berhenti kipasan.
+[ganti] Besoknya dia disuruh ganti beras satu-satu. Dan tiap karung ditimbang, Bu Tini geleng: "Belum pas, Juragan!"

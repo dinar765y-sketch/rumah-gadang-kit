@@ -1,0 +1,35 @@
+[
+ {
+  "video": "01_example",
+  "A_siluet": "bola",
+  "B_rambut_topi": "kid+cap",
+  "C_pola_baju": "dots",
+  "D_set": "kota 1930-an",
+  "E_palet": "oranye-teal siang",
+  "F_kamera": "dorong-tarik",
+  "G_sisipan": "papan harga",
+  "H_suara": "bawaan"
+ },
+ {
+  "video": "02_timbangan_v5",
+  "A_siluet": "lonjong tinggi",
+  "B_rambut_topi": "botak+kumis",
+  "C_pola_baju": "batik",
+  "D_set": "pasar",
+  "E_palet": "merah-krem sore",
+  "F_kamera": "sudut rendah pahlawan",
+  "G_sisipan": "layar HP",
+  "H_suara": "pentatonik mayor 108 bpm marimba"
+ },
+ {
+  "video": "03_rumah_gadang_v1",
+  "A_siluet": "gempal (kepala lebar-kotak)",
+  "B_rambut_topi": "tengkuluk tanduk + saluak + helm proyek + caping + pigtail",
+  "C_pola_baju": "songket",
+  "D_set": "kampung dataran tinggi (rumah gadang)",
+  "E_palet": "merah-hitam-emas + hijau, siang lalu sore",
+  "F_kamera": "guncangan genggam + sudut rendah + dolly lurus",
+  "G_sisipan": "notifikasi HP + papan proyek + close-up batu dan pasak",
+  "H_suara": "pentatonik minor 92 bpm saluang + talempong"
+ }
+]

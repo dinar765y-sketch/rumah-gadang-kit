@@ -1,0 +1,33 @@
+# Bootstrap: unpack rumah-gadang-kit.zip (upload via GitHub web UI) ke root repo.
+# PENTING: git reset workflow HARUS setelah git add -A, mencakup SEMUA .github/workflows/.
+name: Unpack Rumah Gadang
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack zip
+        run: |
+          ls -la rumah-gadang-kit.zip
+          unzip -o rumah-gadang-kit.zip
+          rm rumah-gadang-kit.zip
+          mkdir -p workflows-copy
+          cp -n .github/workflows/*.yml workflows-copy/ 2>/dev/null || true
+          ls -la
+          test -f src/videos/03_rumah_gadang_v1/timeline.ts && echo "03_rumah_gadang_v1 OK" || (echo "03_rumah_gadang_v1 MISSING"; exit 1)
+          grep -n "LOOK_DOF" src/engine/look/look.ts
+      - name: Commit unpacked tree (never workflow files)
+        run: |
+          git config user.name "rumah-gadang-kit-upload"
+          git config user.email "upload@local"
+          git add -A
+          git reset -q -- .github/workflows/
+          git checkout -- .github/workflows/ 2>/dev/null || true
+          git status --short | head -100
+          git commit -m "Rumah Gadang KIT v1 (03_rumah_gadang_v1) apa adanya" || echo "nothing to commit"
+          git push
