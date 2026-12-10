@@ -1,0 +1,29 @@
+name: unpack
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack kit
+        run: |
+          set -eux
+          unzip -o rumah-gadang-kit.zip
+          rm rumah-gadang-kit.zip
+          mkdir -p workflows-copy
+          for f in .github/workflows/*; do
+            [ -f "$f" ] || continue
+            if [ "$(basename "$f")" != "unpack.yml" ]; then cp "$f" workflows-copy/; fi
+          done
+          ls -la
+          ls -la .github/workflows workflows-copy || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git reset -- .github/workflows/
+          git checkout -- .github/workflows/ || true
+          git status --short
+          git commit -m "Unpack rumah-gadang-kit"
+          git push origin HEAD:main
